@@ -28,7 +28,7 @@ It includes:
 
 - My name
 - A short introduction
-- QA, Business Analysis, Software Development, and AI
+- QA, Business Analysis, Software Development, AI, and Cybersecurity
 - My interactive white owl
 - Featured projects
 
