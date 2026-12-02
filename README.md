@@ -170,11 +170,14 @@ An interactive 14-slide presentation about my five strengths (detail-oriented, a
 - Live presentation: https://mariiakit-official.github.io/one-word-five-gifts/
 - Repository: https://github.com/mariiakit-official/one-word-five-gifts
 
-### Individual Tech Project
+### ScamShield AI (individual project)
 
-This will become one of my main portfolio projects.
+An accessible web app in five languages that checks suspicious messages with evidence, guides recovery after a scam,
+and teaches people to spot scams in an interactive Academy. React, TypeScript, Node.js, SQL Server, Claude AI;
+204 automated tests and 32 end-to-end tests. Presented at the Tech Expo, December 2, 2026.
 
-I plan to build something that solves a real problem and may include AI and/or cybersecurity.
+- Case study page: `scamshield.html`
+- Repository: https://github.com/mariiakit-official/scam-shield
 
 
 

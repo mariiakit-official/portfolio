@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="ScamShield AI: an accessible, multilingual web app that checks suspicious messages with evidence, guides recovery and teaches people to spot scams. Case study of my individual project.">
+    <title>ScamShield AI | Mariia Kit</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta property="og:title" content="ScamShield AI | Mariia Kit">
+    <meta property="og:description" content="ScamShield AI: an accessible, multilingual web app that checks suspicious messages with evidence, guides recovery and teaches people to spot scams.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#07171b">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="Projects">
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">MK</span><span>Mariia
+                Kit</span></a><button class="menu-toggle" type="button" aria-label="Toggle navigation"
+            aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Main navigation"><a data-page="Home" href="index.html">Home</a><a
+                data-page="About" href="about.html">About</a><a data-page="Skills" href="skills.html">Skills</a><a
+                data-page="Projects" href="projects.html">Projects</a><a data-page="Contact"
+                href="contact.html">Contact</a></nav>
+        <div class="header-actions"><a href="https://github.com/mariiakit-official" target="_blank"
+                rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/mariia-kit-profile"
+                target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="resume-link" href="resume.pdf"
+                target="_blank" rel="noopener">Resume</a></div>
+    </header>
+    <main>
+        <section class="page-intro container">
+            <p class="eyebrow">INDIVIDUAL PROJECT · AI · CYBERSECURITY · I.C.STARS</p>
+            <h1>ScamShield AI: <em>knowledge is your strongest shield.</em></h1>
+            <p class="page-lead">An accessible web app in five languages that checks suspicious messages, shows the
+                evidence behind every rating, helps people recover after a scam, and teaches them to spot the next one.
+                I designed, built and tested it on my own.</p>
+            <dl class="fact-grid">
+                <div><dt>Type</dt><dd>Individual project, full-stack web application</dd></div>
+                <div><dt>Program</dt><dd>i.c.stars, Oct to Dec 2026 (started as a prototype, then rebuilt as a standalone app)</dd></div>
+                <div><dt>My role</dt><dd>Product owner, designer, developer and tester</dd></div>
+                <div><dt>Presented</dt><dd>Tech Expo, December 2, 2026</dd></div>
+            </dl>
+            <nav class="page-nav" aria-label="On this page"><a href="#problem">Problem &amp; solution</a><a
+                    href="#built">What I built</a><a href="#privacy">Privacy &amp; security</a><a
+                    href="#quality">Testing &amp; accessibility</a><a href="#screenshots">Screenshots</a><a
+                    href="#stack">Tech &amp; skills</a></nav>
+            <a class="text-link" href="projects.html">← Back to projects</a>
+        </section>
+
+        <section class="container section-space compact" id="cover">
+            <figure class="case-figure">
+                <img src="images/scamshield/scamshield-cover.webp" alt="ScamShield AI shield logo with the slogan Knowledge is your strongest shield and the pillars Investigate, Protect, Educate" width="1200" height="600" decoding="async">
+                <figcaption>Investigate. Protect. Educate.</figcaption>
+            </figure>
+        </section>
+
+        <section class="container section-space compact" id="problem">
+            <div class="card-grid">
+                <article class="card"><span class="card-number">THE PROBLEM</span>
+                    <h3>Scams target the people least able to check them</h3>
+                    <p>Fake bank alerts, delivery fees, “Hi Mum, new number” texts and invoice fraud reach older adults,
+                        newcomers reading in a second language, and small teams with no security staff. Most tools give a
+                        yes/no answer without explaining why, and say nothing about what to do next.</p>
+                </article>
+                <article class="card"><span class="card-number">THE SOLUTION</span>
+                    <h3>Explain the evidence, then help people act</h3>
+                    <ul class="case-list">
+                        <li><strong>Investigate:</strong> a risk rating where every finding quotes the exact words or link that triggered it.</li>
+                        <li><strong>Protect:</strong> “What to do now” steps, a recovery checklist and a chat assistant.</li>
+                        <li><strong>Educate:</strong> an Academy of fictional practice messages that teaches the warning signs.</li>
+                    </ul>
+                    <p>Personal data is hidden before anything is analysed, and the AI can never decide the rating on its own.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="container section-space compact" id="built">
+            <p class="eyebrow">WHAT I BUILT</p>
+            <h2 class="section-title">From a message to a safer decision.</h2>
+            <div class="card-grid">
+                <article class="card lesson-card"><span class="card-number">01 / DETECTION</span>
+                    <h3>Evidence-based rule engine with grounded AI</h3>
+                    <ul class="case-list">
+                        <li>Rules for urgency, threats, requests for passwords, codes or payment, look-alike domains, raw-IP links and prompt injection.</li>
+                        <li>Optional AI (Claude or a local Ollama model) may add findings only if it quotes the message word for word.</li>
+                        <li>Checks text, emails, links and QR codes, and says what could not be checked.</li>
+                    </ul>
+                </article>
+                <article class="card lesson-card"><span class="card-number">02 / PROTECT</span>
+                    <h3>Recovery and the “Ask ScamShield” assistant</h3>
+                    <p>A recovery checklist grouped into immediate actions, account protection, reporting and monitoring,
+                        plus a chat assistant with page-aware questions. AI answers are shown through a safe Markdown
+                        subset, so no HTML or outside links can be injected.</p>
+                </article>
+                <article class="card lesson-card"><span class="card-number">03 / EDUCATE</span>
+                    <h3>ScamShield Academy</h3>
+                    <p>Five modules of fictional SMS, email, call and chat messages, and a mixed “ScamShield Challenge”.
+                        After each answer, the warning signs are highlighted, with an explanation and a safe action.</p>
+                </article>
+                <article class="card lesson-card"><span class="card-number">04 / BUSINESS</span>
+                    <h3>Team workspace with tenant isolation</h3>
+                    <p>Companies with Owner, Admin, Analyst and Viewer roles, invitations, bulk CSV checks, cases, an audit
+                        log and CSV/PDF reports. Every request checks membership, so one company can never see another’s data.</p>
+                </article>
+                <article class="card lesson-card"><span class="card-number">05 / FEEDBACK LOOP</span>
+                    <h3>“Was this rating right?”</h3>
+                    <p>Users can say when a rating was wrong. The app owner sees agreement, a table of our rating
+                        against what users said, and can export reviewed examples into the AI test set.</p>
+                </article>
+                <article class="card lesson-card"><span class="card-number">06 / DESIGN</span>
+                    <h3>The “Living Shield” identity</h3>
+                    <p>A consistent visual system of 13 inline SVG illustrations, an interactive home page and gentle
+                        motion that switches off with reduced-motion settings.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="container section-space compact fold-section" id="privacy">
+            <details class="fold">
+                <summary><span class="eyebrow">PRIVACY &amp; SECURITY BY DESIGN</span><h2 class="section-title">Personal data is hidden before anything else happens.</h2><span class="fold-teaser">Redaction before analysis, hashed passwords and sessions, strict browser security headers and opt-in data sharing.</span><span class="fold-toggle" aria-hidden="true"><span class="more">Show more</span><span class="less">Show less</span></span></summary>
+                <div class="fold-body">
+            <div class="card-grid">
+                <article class="card"><span class="card-number">PRIVACY</span>
+                    <h3>The user decides what is sent and stored</h3>
+                    <ul class="case-list">
+                        <li>A privacy step hides emails, phone, card and bank numbers and one-time codes before analysis.</li>
+                        <li>History is saved only if the user chooses. Users can export or delete their data.</li>
+                        <li>Message text in feedback is stored only with explicit opt-in, and is cleaned again on the server.</li>
+                    </ul>
+                </article>
+                <article class="card"><span class="card-number">SECURITY</span>
+                    <h3>Defence in depth</h3>
+                    <ul class="case-list">
+                        <li>Passwords hashed with scrypt, and session tokens and email codes stored only as SHA-256 hashes.</li>
+                        <li>httpOnly, SameSite cookies, a cross-site request check and a strict Content-Security-Policy.</li>
+                        <li>Parameterised SQL everywhere, and AI output is never rendered as HTML.</li>
+                    </ul>
+                </article>
+            </div>
+                </div>
+            </details>
+        </section>
+
+        <section class="container section-space compact fold-section" id="quality">
+            <details class="fold">
+                <summary><span class="eyebrow">TESTING &amp; ACCESSIBILITY</span><h2 class="section-title">Built test-first, for everyone.</h2><span class="fold-teaser">204 automated tests, 32 end-to-end browser tests, 0 serious accessibility issues, five languages.</span><span class="fold-toggle" aria-hidden="true"><span class="more">Show more</span><span class="less">Show less</span></span></summary>
+                <div class="fold-body">
+            <div class="card-grid">
+                <article class="card"><span class="card-number">QA</span>
+                    <h3>Test-driven development</h3>
+                    <ul class="case-list">
+                        <li>204 unit, service, API and UI tests (Vitest). Permission tests run on an in-memory store <em>and</em> the real SQL schema.</li>
+                        <li>32 end-to-end tests with Playwright against a real server and database: sign-up, privacy, roles, tenant isolation, bulk upload, exports and more.</li>
+                        <li>Automated accessibility checks with axe-core in light and dark themes: 0 serious or critical issues.</li>
+                        <li>Continuous integration on GitHub Actions: typecheck, tests and build on every push.</li>
+                    </ul>
+                </article>
+                <article class="card"><span class="card-number">ACCESSIBILITY</span>
+                    <h3>Digital safety is for everyone</h3>
+                    <ul class="case-list">
+                        <li>English, Ukrainian, Spanish, Polish and French.</li>
+                        <li>Read aloud, text up to 200%, keyboard shortcuts and focus management on every page.</li>
+                        <li>Light, dark and high-contrast themes, and reduced motion. Never colour alone to show risk or correctness.</li>
+                    </ul>
+                </article>
+            </div>
+                </div>
+            </details>
+        </section>
+
+        <section class="container section-space compact" id="screenshots">
+            <p class="eyebrow">SCREENSHOTS</p>
+            <h2 class="section-title">ScamShield up close.</h2>
+            <div class="slider" id="shots-slider" aria-roledescription="carousel" aria-label="ScamShield AI screenshots">
+                <div class="slider-picks" role="group" aria-label="Pick a screenshot">
+                    <button type="button" aria-pressed="true" data-i="0">Home</button>
+                    <button type="button" aria-pressed="false" data-i="1">Report</button>
+                    <button type="button" aria-pressed="false" data-i="2">Academy</button>
+                    <button type="button" aria-pressed="false" data-i="3">Recovery &amp; chat</button>
+                    <button type="button" aria-pressed="false" data-i="4">Business</button>
+                    <button type="button" aria-pressed="false" data-i="5">Rating feedback</button>
+                </div>
+                <div class="slider-stage">
+                    <button type="button" class="slider-arrow prev" aria-label="Previous screenshot">←</button>
+                    <figure>
+                        <a class="slider-link" href="images/scamshield/scamshield-home.webp" target="_blank" rel="noopener"><img
+                                class="slider-img" src="images/scamshield/scamshield-home.webp"
+                                alt="ScamShield AI home page: the slogan Knowledge is your strongest shield and an interactive shield surrounded by Emails, Text messages, Suspicious links and Learning"
+                                width="1440" height="900" decoding="async"></a>
+                        <figcaption class="slider-cap" aria-live="polite"><span class="slider-count">1 / 6</span> Home: the
+                            interactive “Living Shield” and the three pillars.</figcaption>
+                    </figure>
+                    <button type="button" class="slider-arrow next" aria-label="Next screenshot">→</button>
+                </div>
+            </div>
+            <p class="fineprint">All screenshots use fictional people, companies and messages. Click a screenshot to open it full size.</p>
+        </section>
+
+        <section class="container section-space compact fold-section" id="stack">
+            <details class="fold">
+                <summary><span class="eyebrow">TECH STACK &amp; SKILLS</span><h2 class="section-title">What I worked with.</h2><span class="fold-teaser">React, TypeScript, Node.js, SQL Server, Claude and Ollama, Vitest and Playwright, plus the skills this project grew.</span><span class="fold-toggle" aria-hidden="true"><span class="more">Show more</span><span class="less">Show less</span></span></summary>
+                <div class="fold-body">
+            <div class="card-grid">
+                <article class="card"><span class="card-number">TECH STACK</span>
+                    <div class="tag-list"><span>React 18</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>Node.js 22</span><span>Express</span><span>SQL Server</span><span>SQLite</span><span>Claude API</span><span>Ollama</span><span>Vitest</span><span>Playwright</span><span>axe-core</span><span>GitHub Actions</span></div>
+                </article>
+                <article class="card"><span class="card-number">SKILLS</span>
+                    <div class="tag-list"><span>Full-stack TypeScript</span><span>Test-driven development</span><span>Test automation</span><span>Privacy by design</span><span>Secure coding</span><span>AI integration &amp; grounding</span><span>Accessibility (WCAG)</span><span>Internationalisation</span><span>UX &amp; visual design</span><span>Product thinking</span></div>
+                </article>
+            </div>
+                </div>
+            </details>
+        </section>
+
+        <section class="container section-space">
+            <article class="card reflection-card"><span class="card-number">OUTCOME</span>
+                <h2>Presented at the Tech Expo.</h2>
+                <p>A working application demonstrated live at the Tech Expo on December 2, 2026: checking a real-looking
+                    scam message, explaining the evidence, guiding recovery, practising in the Academy, and showing the
+                    business workspace with synthetic data.</p>
+                <p>Next: putting it online so anyone can use it, a native-speaker review of the translations, and using
+                    real user feedback to improve the detection.</p>
+                <div class="project-links"><a class="text-link" href="https://github.com/mariiakit-official/scam-shield"
+                        target="_blank" rel="noopener noreferrer">View the code on GitHub →</a><a class="text-link"
+                        href="projects.html">← Back to projects</a></div>
+            </article>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner"><span>© 2026 Mariia Kit · Built with curiosity and persistence.</span>
+            <div><a href="https://github.com/mariiakit-official">GitHub</a><a
+                    href="https://www.linkedin.com/in/mariia-kit-profile">LinkedIn</a><a
+                    href="mailto:mkit@icstars.org">Email</a></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+    (() => {
+        // Open a folded section when a link points to it (menu, a link on this page, or a shared URL).
+        const openTarget = () => {
+            const el = location.hash && document.getElementById(location.hash.slice(1));
+            const d = el && (el.querySelector('details.fold') || el.closest('details.fold'));
+            if (d) d.open = true;
+        };
+        window.addEventListener('hashchange', openTarget);
+        openTarget();
+
+        // Screenshot slider: one image at a time; arrows, the picks above, keyboard arrows or swipe.
+        const root = document.getElementById('shots-slider');
+        if (!root) return;
+        const shots = [
+            ['scamshield-home.webp', 1440, 900, 'ScamShield AI home page: the slogan Knowledge is your strongest shield and an interactive shield surrounded by Emails, Text messages, Suspicious links and Learning', 'Home: the interactive “Living Shield” and the three pillars.'],
+            ['scamshield-report.webp', 1440, 900, 'Investigation report showing High Risk, a What to do now box with three steps, and quoted evidence', 'Report: risk, “What to do now”, and evidence quoted from the message.'],
+            ['scamshield-challenge.webp', 1440, 900, 'ScamShield Challenge question with a fictional text message, the answer Strong warning signs and a Correct explanation', 'Academy practice: fictional messages, feedback and a safe action.'],
+            ['scamshield-recovery-chat.webp', 1440, 900, 'Recovery page with situation cards and a checklist, and the Ask ScamShield chat answering a question', 'Recovery checklist and the Ask ScamShield chat assistant.'],
+            ['scamshield-business.webp', 1440, 900, 'Business dashboard for a synthetic demo company: KPI cards, risk distribution and cases by status', 'Business workspace: roles, KPIs and cases (synthetic demo data).'],
+            ['scamshield-feedback.webp', 1440, 900, 'Rating feedback page: agreement rate, a table of our rating versus what users said, and the latest disagreements', '“Was this rating right?” results for the app owner.']
+        ];
+        const img = root.querySelector('.slider-img'), link = root.querySelector('.slider-link'),
+            cap = root.querySelector('.slider-cap'), picks = [...root.querySelectorAll('.slider-picks button')];
+        let i = 0;
+        shots.forEach(([f]) => { const p = new Image(); p.src = 'images/scamshield/' + f; });
+        const show = (n) => {
+            i = (n + shots.length) % shots.length;
+            const [f, w, h, alt, text] = shots[i];
+            img.src = link.href = 'images/scamshield/' + f; img.width = w; img.height = h; img.alt = alt;
+            cap.innerHTML = '<span class="slider-count">' + (i + 1) + ' / ' + shots.length + '</span> ' + text;
+            picks.forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
+        };
+        root.querySelector('.prev').addEventListener('click', () => show(i - 1));
+        root.querySelector('.next').addEventListener('click', () => show(i + 1));
+        picks.forEach((b) => b.addEventListener('click', () => show(+b.dataset.i)));
+        root.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') { e.preventDefault(); show(i - 1); }
+            if (e.key === 'ArrowRight') { e.preventDefault(); show(i + 1); }
+        });
+        let x0 = null;
+        const stage = root.querySelector('.slider-stage');
+        stage.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+        stage.addEventListener('touchend', (e) => {
+            if (x0 === null) return;
+            const dx = e.changedTouches[0].clientX - x0; x0 = null;
+            if (Math.abs(dx) > 40) show(dx < 0 ? i + 1 : i - 1);
+        });
+    })();
+    </script>
+</body>
+
+</html>
