@@ -174,7 +174,7 @@ An interactive 14-slide presentation about my five strengths (detail-oriented, a
 
 An accessible web app in five languages that checks suspicious messages with evidence, guides recovery after a scam,
 and teaches people to spot scams in an interactive Academy. React, TypeScript, Node.js, SQL Server, Claude AI;
-204 automated tests and 32 end-to-end tests. Presented at the Tech Expo, December 2, 2026.
+207 automated tests and 32 end-to-end tests. Presented at the Tech Expo, December 2, 2026.
 
 - Case study page: `scamshield.html`
 - Repository: https://github.com/mariiakit-official/scam-shield
