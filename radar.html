@@ -76,6 +76,44 @@
             </div>
         </section>
 
+        <section class="container section-space compact" id="fix-lifecycle">
+            <p class="eyebrow">OUR PROPOSAL · APPROVE, MONITOR, PROVE</p>
+            <h2 class="section-title">From an approved fix to proof that it held.</h2>
+            <p class="section-lead">Closing a ticket does not mean the problem is gone. Our team proposed a fix process
+                where every step has an owner, and a Problem closes only when the data shows the fix worked.</p>
+            <ol class="step-strip" aria-label="Fix steps">
+                <li>Fix proposed</li><li>Approved</li><li>Implementing</li><li>Monitoring</li><li>Closed</li>
+            </ol>
+            <div class="lesson-grid three-grid">
+                <article class="card lesson-card"><span class="card-number">01 / APPROVE WITH CONTEXT</span>
+                    <h3>The owner signs off first</h3>
+                    <p>The Application Technical Lead proposes the fix with a target date, and the Application Owner
+                        approves it before anything changes. The relationship map shows which other applications share
+                        the same branches, so the owner can check them before approving.</p>
+                </article>
+                <article class="card lesson-card"><span class="card-number">02 / MONITORING ON EVIDENCE</span>
+                    <h3>How long to watch depends on the data</h3>
+                    <p>RADAR uses how often the issue happened before the fix to work out how many quiet working days
+                        prove it is gone, at 99% confidence, within limits for each priority. An issue seen 16 times a
+                        day needs about 3 quiet days; a rare one needs up to 21. Close stays locked, with the reason on
+                        screen, until the evidence is there.</p>
+                </article>
+                <article class="card lesson-card"><span class="card-number">03 / A PERSON DECIDES</span>
+                    <h3>No automatic reopen</h3>
+                    <p>If the issue comes back, RADAR marks the Problem “Ready to reopen” with the new incidents and the
+                        reason. The local AI can compare a single new incident with the old ones, but only the Technical
+                        Lead confirms the reopen or marks it “Not the same issue.”</p>
+                </article>
+            </div>
+            <article class="card reflection-card case-note"><span class="card-number">FIX CHECK</span>
+                <p>A Fix check page answers “Did the fix hold?” for every fixed Problem: <strong>Holding</strong>,
+                    <strong>Watch</strong>, <strong>Came back</strong> or <strong>Too early</strong>, with an estimate
+                    of incidents avoided. It also flags open Problems that are getting worse and new symptoms that are
+                    rising before they become a Problem.</p>
+                <p>Every number is a proposal that Medline can change in its settings.</p>
+            </article>
+        </section>
+
         <section class="container section-space compact">
             <p class="eyebrow">WHAT I BUILT</p>
             <h2 class="section-title">My part of RADAR.</h2>
@@ -99,6 +137,7 @@
                 <article class="card lesson-card"><span class="card-number">03 / PRIVACY</span>
                     <h3>Personal data never reaches the AI</h3>
                     <p>I changed how tickets are grouped so personal data never reaches the AI.</p>
+                    <a class="text-link" href="#privacy">How RADAR protects personal data ↓</a>
                 </article>
                 <article class="card lesson-card"><span class="card-number">04 / USABILITY</span>
                     <h3>Role-based status filters</h3>
@@ -126,13 +165,46 @@
                     <p>Opens on customer-facing Problems.</p>
                 </article>
             </div>
-            <figure class="case-figure">
-                <a href="images/radar/radar-two-roles.webp" target="_blank" rel="noopener"><img
-                        src="images/radar/radar-two-roles.webp"
-                        alt="Two RADAR screens side by side: the Application Technical Lead's map opens by location with states and hot spots; the Application Owner's map opens by application with his portfolio"
-                        width="2000" height="831" loading="lazy" decoding="async"></a>
-                <figcaption>One map, two roles: the Technical Lead sees branches, the Application Owner sees applications.</figcaption>
-            </figure>
+        </section>
+
+        <section class="container section-space compact" id="privacy">
+            <p class="eyebrow">PRIVACY BY DESIGN</p>
+            <h2 class="section-title">Personal data is cleaned before anything else happens.</h2>
+            <p class="section-lead">Incident tickets can contain names, emails, phone numbers and even patient details.
+                RADAR cleans every ticket the moment it is imported, before it is stored, shown on a screen, written to
+                a log, sent in a notification or given to the AI.</p>
+            <div class="card-grid">
+                <article class="card"><span class="card-number">01 / DROP</span>
+                    <h3>People fields are never stored</h3>
+                    <p>Columns such as customer, customer email, reported by, owner and resolved by are dropped on
+                        import.</p>
+                </article>
+                <article class="card"><span class="card-number">02 / MASK</span>
+                    <h3>Free text is masked</h3>
+                    <p>In summaries, descriptions and resolutions, emails become <code>[email]</code>, phone numbers
+                        <code>[phone]</code>, SSN-like numbers <code>[ssn]</code> and labeled patient names
+                        <code>[patient]</code>. Email signatures and pasted images are removed.</p>
+                </article>
+                <article class="card"><span class="card-number">03 / ONE WAY IN</span>
+                    <h3>Every import is cleaned the same way</h3>
+                    <p>File uploads, manual entry and ticket exports all go through one cleaning step, so the same
+                        cleaned text appears on screens, in notifications, in logs and in exports.</p>
+                </article>
+                <article class="card"><span class="card-number">04 / LOCAL AI</span>
+                    <h3>The AI sees the minimum, on Medline’s machine</h3>
+                    <p>The AI runs locally, so no data leaves Medline. It reads only cleaned incidents and counts, it
+                        cannot set priority, team, SLA or status, and any answer that cites an incident it was not
+                        given is thrown away.</p>
+                </article>
+            </div>
+            <article class="card reflection-card case-note"><span class="card-number">MY FIX</span>
+                <p>I found that RADAR built the key it uses to group similar tickets from the original summary, before
+                    masking, and the AI reads that key. I changed it to use the masked summary and added a test with a
+                    made-up patient name, email and phone number, so personal data never reaches the AI.</p>
+                <p><strong>Honest limit:</strong> pattern matching does not catch everything, such as a name written
+                    without a label or a street address. Before production, the cleaning step should use Medline’s
+                    approved data loss prevention service. Until then, RADAR runs on made-up data only.</p>
+            </article>
         </section>
 
         <section class="container section-space compact">
